@@ -1,0 +1,22 @@
+{
+  "name": "gas-token-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.28.0",
+    "hardhat-gas-reporter": "^2.3.0"
+  },
+  "dependencies": {
+    "20": "^3.1.9",
+    "dotenv": "^17.2.3"
+  }
+}
